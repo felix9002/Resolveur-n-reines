@@ -2,10 +2,9 @@
 
 ## Utilisation
 Aucune installation n'est nécessaire.
-1. Décompresser l'archive.
-2. Ouvrir le dossier dans VS Code.
-3. Ouvrir `index.html` dans un navigateur (double-clic) ou avec Live Server.
-4. Saisir n et cliquer sur « Résoudre ».
+1. Ouvrir le dossier dans VS Code.
+2. Ouvrir `index.html` dans un navigateur (double-clic) ou avec Live Server.
+3. Saisir n et cliquer sur « Résoudre ».
 
 ## Démarche logique
 `Q(i,j)` signifie qu'une reine occupe la case de ligne i et colonne j.
