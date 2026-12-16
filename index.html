@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résolveur des n reines</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body><main class="app">
+<header><p class="eyebrow">Logique propositionnelle · CNF · SAT</p><h1>Le problème des <span>n reines</span></h1>
+<p class="intro">Placez n reines sur un échiquier n × n sans qu'aucune ne puisse en attaquer une autre.</p></header>
+<section class="panel"><label for="size">Taille de l'échiquier (n)</label><div class="controls">
+<input id="size" type="number" min="1" max="30" value="8"><button id="solve">Résoudre</button><button id="clear" class="secondary">Effacer</button></div>
+<p class="hint">Le solveur SAT fonctionne directement dans le navigateur. Valeurs conseillées : 1 à 15.</p><p id="status" role="status">Choisissez n puis cliquez sur « Résoudre ».</p></section>
+<section class="panel"><div class="heading"><h2>Échiquier</h2><span id="board-label">Aucune solution affichée</span></div><div id="board" class="placeholder">L'échiquier apparaîtra ici.</div></section>
+<section class="panel"><h2>Modélisation logique</h2><ol>
+<li><b>Variable :</b> Q(i,j) signifie qu'une reine occupe la ligne i et la colonne j.</li>
+<li><b>Lignes :</b> au moins une reine par ligne ; au plus une reine par ligne.</li>
+<li><b>Colonnes et diagonales :</b> au plus une reine par colonne et diagonale.</li>
+<li><b>CNF :</b> chaque contrainte « au plus une » devient (¬A ∨ ¬B).</li>
+<li><b>SAT :</b> DPLL cherche une affectation qui satisfait toutes les clauses.</li></ol>
+<p class="note">Une reine par ligne sur n lignes implique exactement n reines au total. Le programme cherche une solution, pas les 92 solutions de n = 8.</section>
+<footer>Projet pédagogique — JavaScript, HTML et CSS.</footer></main></body></html>
